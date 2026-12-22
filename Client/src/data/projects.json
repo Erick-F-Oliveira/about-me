@@ -2,26 +2,40 @@
   {
     "title": "Jogo de Tabuleiro",
     "description": "Um jogo de cartas e tabuleiro desenvolvido com React e Three.js, onde os jogadores coloboram para montarem os tres tipos de baralhos, e depois se enfrentam para coletarem os cristais em campo.",
-    "technologies": ["React","Vite", "Three.js", "Node.js", "Express", "MongoDB"],
+    "technologies": [
+      "React",
+      "Vite",
+      "Three.js",
+      "Node.js",
+      "Express",
+      "MongoDB"
+    ],
     "private": true,
     "status": "Em desenvolvimento",
-    "link":"/clickboard"
+    "link": "/clickboard"
   },
   {
     "title": "TormentAPI",
     "description": "API de fã para consulta de nomes, criaturas, locais e referências do cenário de Tormenta.\nO objetivo é facilitar a busca e indicar onde encontrar as informações nos materiais oficiais.",
-    "technologies": ["React","Vite", "Jsonwebtoken","Node.js", "Express", "MongoDB"],
+    "technologies": [
+      "React",
+      "Vite",
+      "Jsonwebtoken",
+      "Node.js",
+      "Express",
+      "MongoDB"
+    ],
     "private": false,
     "status": "Em desenvolvimento",
-    "link":"https://github.com/Erick-F-Oliveira/TormentAPI"
+    "link": "https://github.com/Erick-F-Oliveira/TormentAPI"
   },
-    {
+  {
     "title": "Itsik",
     "description": "O bot de miscelânea para Tormenta 20 e para ajudar a engajar os servidores \nCom varias funcionalidades, como coleta de moedas, busca de itens, tickets de vantagens e muito mais",
-    "technologies": ["Discord.js","Node.js", "Express", "MongoDB"],
+    "technologies": ["Discord.js", "Node.js", "Express", "MongoDB"],
     "private": true,
     "status": "Em produção",
-    "link":"https://itsik-omega.vercel.app/"
+    "link": "https://itsikbot.com/"
   },
   {
     "title": "Meu Advento",
@@ -29,7 +43,7 @@
     "technologies": ["Next.js", "Node.js", "Express", "MongoDB"],
     "private": true,
     "status": "Em produção",
-    "link":"https://www.meuadvento.com.br"
+    "link": "https://www.meuadvento.com.br"
   },
 
   {
@@ -38,7 +52,6 @@
     "technologies": ["HTML", "CSS", "JavaScript"],
     "private": false,
     "status": "Em produção",
-    "link":"https://github.com/Erick-F-Oliveira/calculadora-atributos"
-
+    "link": "https://github.com/Erick-F-Oliveira/calculadora-atributos"
   }
 ]

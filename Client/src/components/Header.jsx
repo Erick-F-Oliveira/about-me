@@ -1,4 +1,4 @@
-import {Link} from "react-router-dom";
+import { Link } from "react-router-dom";
 const Header = () => {
   return (
     <div className="navbar bg-base-100 shadow-sm">
@@ -18,19 +18,18 @@ const Header = () => {
           <li>
             <Link to="/contacts">Contatos</Link>
           </li>
-         <li>
-    <label className="flex cursor-pointer gap-2 items-center">
-      <span className="label-text">🌙</span>
-      <input
-        type="checkbox"
-        value="emerald"
-        className="toggle theme-controller"
-      />
-      <span className="label-text">☀️</span>
-    </label>
-  </li>
-
-</ul>
+          <li>
+            <label className="flex cursor-pointer gap-2 items-center">
+              <span className="label-text">🌙</span>
+              <input
+                type="checkbox"
+                value="emerald"
+                className="toggle theme-controller"
+              />
+              <span className="label-text">☀️</span>
+            </label>
+          </li>
+        </ul>
       </div>
     </div>
   );
